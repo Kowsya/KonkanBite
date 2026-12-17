@@ -1,0 +1,1833 @@
+[
+  {
+    "id": "xit-kodi",
+    "name": "Goan Fish Curry Rice",
+    "local_name": "Xit Kodi",
+    "aliases": [
+      "fish curry",
+      "fish curry rice",
+      "xit kodi",
+      "kodi",
+      "goan fish curry",
+      "fish curry and rice"
+    ],
+    "category": "main",
+    "diet": "pescatarian",
+    "spice": 3,
+    "protein": "high",
+    "description": "The everyday Goan meal: a tangy coconut and red chilli fish curry served over rice.",
+    "origin": "A staple of Goan homes and tavernas, built on coconut, kokum or tamarind and the day's catch.",
+    "tip": "Add the fish only at the end and never stir hard; fish breaks easily. Rest the curry 20 minutes for a deeper flavour.",
+    "allergens": [
+      "fish"
+    ],
+    "season": "Fresh local fish is most reliable outside the monsoon fishing ban (roughly June to July).",
+    "sustainability": [
+      "Coconut and kokum are widely grown along the Konkan coast",
+      "Ask for locally landed, in-season fish"
+    ],
+    "ingredients": [
+      {
+        "name": "Firm white fish steaks (kingfish, pomfret or similar)",
+        "qty": "500 g",
+        "group": "main"
+      },
+      {
+        "name": "Cooked rice, to serve",
+        "qty": "3 cups",
+        "group": "main"
+      },
+      {
+        "name": "Onion, chopped",
+        "qty": "1 medium",
+        "group": "main"
+      },
+      {
+        "name": "Coconut oil",
+        "qty": "1 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Tamarind pulp",
+        "qty": "2 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Grated fresh coconut",
+        "qty": "1 cup",
+        "group": "masala"
+      },
+      {
+        "name": "Dried Kashmiri red chillies",
+        "qty": "6",
+        "group": "masala"
+      },
+      {
+        "name": "Coriander seeds",
+        "qty": "1 tbsp",
+        "group": "masala"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": "1 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Turmeric powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Garlic cloves",
+        "qty": "4",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Grind coconut, red chillies, coriander seeds, cumin, turmeric and garlic with a little water into a smooth paste.",
+      "Heat coconut oil in a pot and soften the chopped onion for 4 to 5 minutes.",
+      "Add the paste and 2 cups of water. Bring to a gentle simmer for 10 minutes.",
+      "Stir in tamarind pulp and salt and taste for sourness.",
+      "Slide in the fish pieces, cover and cook on low heat for 6 to 8 minutes until just cooked.",
+      "Rest for 15 to 20 minutes, then serve with hot rice."
+    ]
+  },
+  {
+    "id": "prawn-balchao",
+    "name": "Prawn Balchao",
+    "local_name": "Camarao Balchao",
+    "aliases": [
+      "balchao",
+      "prawn balchao",
+      "prawn pickle"
+    ],
+    "category": "main",
+    "diet": "pescatarian",
+    "spice": 5,
+    "protein": "high",
+    "description": "Fiery, tangy prawns cooked down in a vinegar and chilli masala; works like a pickle and keeps for days.",
+    "origin": "A Goan-Portuguese classic, traditionally made with toddy vinegar and kept as a preserve.",
+    "tip": "Cook the masala until the oil separates; that oil is what preserves the balchao.",
+    "allergens": [
+      "shellfish"
+    ],
+    "season": "Use fresh prawns; avoid during the monsoon fishing ban.",
+    "sustainability": [
+      "Prefer prawns sourced locally and in season"
+    ],
+    "ingredients": [
+      {
+        "name": "Prawns, cleaned",
+        "qty": "500 g",
+        "group": "main"
+      },
+      {
+        "name": "Onions, finely chopped",
+        "qty": "2",
+        "group": "main"
+      },
+      {
+        "name": "Tomatoes, chopped",
+        "qty": "2",
+        "group": "main"
+      },
+      {
+        "name": "Oil",
+        "qty": "1/3 cup",
+        "group": "main"
+      },
+      {
+        "name": "Curry leaves",
+        "qty": "10",
+        "group": "main"
+      },
+      {
+        "name": "Sugar",
+        "qty": "1 tsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Dried Kashmiri red chillies",
+        "qty": "12",
+        "group": "masala"
+      },
+      {
+        "name": "Goan or malt vinegar",
+        "qty": "1/2 cup",
+        "group": "masala"
+      },
+      {
+        "name": "Garlic cloves",
+        "qty": "10",
+        "group": "masala"
+      },
+      {
+        "name": "Ginger",
+        "qty": "1 inch",
+        "group": "masala"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": "1 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Turmeric powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Grind chillies, garlic, ginger, cumin and turmeric with vinegar to a thick paste.",
+      "Season the prawns with salt and turmeric, then shallow fry briefly and set aside.",
+      "In the same oil cook the onions until deep golden, then add tomatoes and curry leaves.",
+      "Add the masala paste and cook on low heat until the oil separates.",
+      "Return the prawns, add sugar and a splash of vinegar and cook for 5 minutes.",
+      "Cool and rest overnight if possible. Serve with pao or rice."
+    ]
+  },
+  {
+    "id": "chicken-cafreal",
+    "name": "Chicken Cafreal",
+    "local_name": "Galinha Cafreal",
+    "aliases": [
+      "cafreal",
+      "chicken cafreal"
+    ],
+    "category": "main",
+    "diet": "non_veg",
+    "spice": 3,
+    "protein": "high",
+    "description": "Chicken in a vivid green marinade of coriander, green chilli and whole spices, pan roasted until charred.",
+    "origin": "Of Portuguese-African origin and adopted as a Goan favourite.",
+    "tip": "Marinate at least 4 hours; finish on a hot pan for char.",
+    "allergens": [],
+    "season": "Available year round.",
+    "sustainability": [
+      "Coriander and chillies are easy to source locally and in season"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken pieces",
+        "qty": "700 g",
+        "group": "main"
+      },
+      {
+        "name": "Oil",
+        "qty": "3 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Lime juice",
+        "qty": "2 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Fresh coriander leaves",
+        "qty": "1 large bunch",
+        "group": "masala"
+      },
+      {
+        "name": "Green chillies",
+        "qty": "6",
+        "group": "masala"
+      },
+      {
+        "name": "Garlic cloves",
+        "qty": "8",
+        "group": "masala"
+      },
+      {
+        "name": "Ginger",
+        "qty": "1 inch",
+        "group": "masala"
+      },
+      {
+        "name": "Cloves",
+        "qty": "4",
+        "group": "masala"
+      },
+      {
+        "name": "Cinnamon",
+        "qty": "1 inch",
+        "group": "masala"
+      },
+      {
+        "name": "Black peppercorns",
+        "qty": "10",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Grind coriander, chillies, garlic, ginger, cloves, cinnamon and pepper with lime juice into a green paste.",
+      "Coat the chicken evenly with the paste and salt. Marinate for 4 hours or overnight.",
+      "Heat oil in a heavy pan and add the chicken with the marinade.",
+      "Cover and cook on medium heat for 20 minutes, turning occasionally.",
+      "Uncover and cook until the masala clings and the chicken is lightly charred.",
+      "Serve with fried potatoes, salad and pao."
+    ]
+  },
+  {
+    "id": "pork-vindaloo",
+    "name": "Pork Vindaloo",
+    "local_name": "Vindalho",
+    "aliases": [
+      "vindaloo",
+      "pork vindaloo"
+    ],
+    "category": "main",
+    "diet": "non_veg",
+    "spice": 5,
+    "protein": "high",
+    "description": "Pork marinated in vinegar, chillies and spices; hot, sharp and rich.",
+    "origin": "Derived from the Portuguese carne de vinha d'alhos (meat in wine and garlic), reinvented in Goa with chillies and local vinegar.",
+    "tip": "Marinate overnight; the dish improves a day later.",
+    "allergens": [],
+    "season": "Available year round.",
+    "sustainability": [
+      "Choose local, smaller producers where possible"
+    ],
+    "ingredients": [
+      {
+        "name": "Pork with some fat, cubed",
+        "qty": "700 g",
+        "group": "main"
+      },
+      {
+        "name": "Onions, chopped",
+        "qty": "2",
+        "group": "main"
+      },
+      {
+        "name": "Oil",
+        "qty": "3 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Sugar",
+        "qty": "1 tsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Dried Kashmiri red chillies",
+        "qty": "10",
+        "group": "masala"
+      },
+      {
+        "name": "Goan or malt vinegar",
+        "qty": "1/3 cup",
+        "group": "masala"
+      },
+      {
+        "name": "Garlic cloves",
+        "qty": "10",
+        "group": "masala"
+      },
+      {
+        "name": "Ginger",
+        "qty": "1.5 inch",
+        "group": "masala"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": "1 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Cinnamon",
+        "qty": "1 inch",
+        "group": "masala"
+      },
+      {
+        "name": "Cloves",
+        "qty": "4",
+        "group": "masala"
+      },
+      {
+        "name": "Black peppercorns",
+        "qty": "8",
+        "group": "masala"
+      },
+      {
+        "name": "Turmeric powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Grind chillies and spices with vinegar into a smooth paste.",
+      "Marinate the pork with the paste and salt for at least 6 hours.",
+      "Cook onions in oil until golden.",
+      "Add the pork and marinade and sear for 10 minutes.",
+      "Add 1/2 cup water, cover and simmer for 45 to 60 minutes until tender.",
+      "Add sugar, adjust salt and rest before serving."
+    ]
+  },
+  {
+    "id": "sorpotel",
+    "name": "Sorpotel",
+    "local_name": "Sarapatel",
+    "aliases": [
+      "sorpotel",
+      "sarapatel"
+    ],
+    "category": "main",
+    "diet": "non_veg",
+    "spice": 4,
+    "protein": "high",
+    "description": "A festive pork and offal dish cooked in vinegar and spices that improves over a few days.",
+    "origin": "Goan-Portuguese celebratory dish traditionally served at weddings and Christmas.",
+    "tip": "Reheat daily for two to three days; the flavour deepens.",
+    "allergens": [],
+    "season": "Year round; traditionally festive.",
+    "sustainability": [
+      "Nose-to-tail cooking uses the whole animal and reduces waste"
+    ],
+    "ingredients": [
+      {
+        "name": "Pork, diced",
+        "qty": "500 g",
+        "group": "main"
+      },
+      {
+        "name": "Pork liver, diced",
+        "qty": "150 g",
+        "group": "main"
+      },
+      {
+        "name": "Onions, chopped",
+        "qty": "2",
+        "group": "main"
+      },
+      {
+        "name": "Oil",
+        "qty": "2 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Dried Kashmiri red chillies",
+        "qty": "10",
+        "group": "masala"
+      },
+      {
+        "name": "Goan or malt vinegar",
+        "qty": "1/3 cup",
+        "group": "masala"
+      },
+      {
+        "name": "Garlic cloves",
+        "qty": "8",
+        "group": "masala"
+      },
+      {
+        "name": "Ginger",
+        "qty": "1 inch",
+        "group": "masala"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": "1 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Black peppercorns",
+        "qty": "8",
+        "group": "masala"
+      },
+      {
+        "name": "Cloves",
+        "qty": "4",
+        "group": "masala"
+      },
+      {
+        "name": "Turmeric powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Boil the pork and liver with a little salt until just tender and dice finely.",
+      "Grind chillies, garlic, ginger, cumin, pepper, cloves and turmeric with vinegar.",
+      "Fry onions in oil until golden, then add the masala and cook until the oil separates.",
+      "Add the meat and stock, then simmer for 30 minutes.",
+      "Cool completely and refrigerate overnight.",
+      "Reheat gently and serve with sannas or pao."
+    ]
+  },
+  {
+    "id": "chicken-xacuti",
+    "name": "Chicken Xacuti",
+    "local_name": "Shagoti",
+    "aliases": [
+      "xacuti",
+      "chicken xacuti",
+      "shagoti"
+    ],
+    "category": "main",
+    "diet": "non_veg",
+    "spice": 4,
+    "protein": "high",
+    "description": "Chicken in a roasted coconut and poppy seed gravy layered with whole spices.",
+    "origin": "A signature Goan curry known for its roasted spice paste.",
+    "tip": "Roast the spices on low heat until fragrant; do not let them burn.",
+    "allergens": [],
+    "season": "Year round.",
+    "sustainability": [
+      "Coconut is a local Konkan staple"
+    ],
+    "ingredients": [
+      {
+        "name": "Chicken pieces",
+        "qty": "700 g",
+        "group": "main"
+      },
+      {
+        "name": "Onions, sliced",
+        "qty": "2",
+        "group": "main"
+      },
+      {
+        "name": "Oil",
+        "qty": "3 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Tamarind pulp",
+        "qty": "1 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Grated coconut",
+        "qty": "1 cup",
+        "group": "masala"
+      },
+      {
+        "name": "Poppy seeds",
+        "qty": "1 tbsp",
+        "group": "masala"
+      },
+      {
+        "name": "Dried red chillies",
+        "qty": "8",
+        "group": "masala"
+      },
+      {
+        "name": "Coriander seeds",
+        "qty": "2 tbsp",
+        "group": "masala"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": "1 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Black peppercorns",
+        "qty": "10",
+        "group": "masala"
+      },
+      {
+        "name": "Cloves",
+        "qty": "4",
+        "group": "masala"
+      },
+      {
+        "name": "Cinnamon",
+        "qty": "1 inch",
+        "group": "masala"
+      },
+      {
+        "name": "Star anise",
+        "qty": "1",
+        "group": "masala"
+      },
+      {
+        "name": "Garlic cloves",
+        "qty": "6",
+        "group": "masala"
+      },
+      {
+        "name": "Ginger",
+        "qty": "1 inch",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Dry roast chillies, coriander, cumin, pepper, cloves, cinnamon, star anise, poppy seeds and coconut separately.",
+      "Grind everything with garlic, ginger and water into a paste.",
+      "Brown the onions in oil and add the paste. Cook for 10 minutes.",
+      "Add chicken, salt and 1.5 cups water. Simmer for 25 minutes.",
+      "Stir in tamarind pulp and cook for 5 more minutes.",
+      "Serve with pao or rice."
+    ]
+  },
+  {
+    "id": "ambot-tik",
+    "name": "Ambot Tik",
+    "local_name": "Ambot Tik",
+    "aliases": [
+      "ambot tik",
+      "hot and sour fish curry",
+      "amboti"
+    ],
+    "category": "main",
+    "diet": "pescatarian",
+    "spice": 5,
+    "protein": "high",
+    "description": "A hot and sour Goan curry; 'ambot' means sour and 'tik' means spicy.",
+    "origin": "Traditionally made with shark or other firm fish in a thin, sharp curry.",
+    "tip": "Balance heat and sourness. Taste before the fish goes in and adjust tamarind.",
+    "allergens": [
+      "fish"
+    ],
+    "season": "Use sustainably caught firm fish.",
+    "sustainability": [
+      "Ask for locally caught, in-season fish"
+    ],
+    "ingredients": [
+      {
+        "name": "Firm fish pieces",
+        "qty": "500 g",
+        "group": "main"
+      },
+      {
+        "name": "Onion, chopped",
+        "qty": "1",
+        "group": "main"
+      },
+      {
+        "name": "Coconut oil",
+        "qty": "2 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Tamarind pulp",
+        "qty": "1/4 cup",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Dried red chillies",
+        "qty": "10",
+        "group": "masala"
+      },
+      {
+        "name": "Garlic cloves",
+        "qty": "8",
+        "group": "masala"
+      },
+      {
+        "name": "Ginger",
+        "qty": "1 inch",
+        "group": "masala"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": "1 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Black peppercorns",
+        "qty": "8",
+        "group": "masala"
+      },
+      {
+        "name": "Turmeric powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Grind chillies, garlic, ginger, cumin, pepper and turmeric into a paste with a little water.",
+      "Soften the onion in oil, add the paste and cook for 5 minutes.",
+      "Add 2 cups water and the tamarind pulp and bring to a boil.",
+      "Add fish and simmer on low for 8 minutes.",
+      "Adjust salt and sourness and rest before serving."
+    ]
+  },
+  {
+    "id": "recheado-mackerel",
+    "name": "Recheado Mackerel",
+    "local_name": "Recheado Bangdo",
+    "aliases": [
+      "recheado",
+      "recheado mackerel",
+      "stuffed mackerel",
+      "bangda fry"
+    ],
+    "category": "main",
+    "diet": "pescatarian",
+    "spice": 4,
+    "protein": "high",
+    "description": "Whole mackerel stuffed with a red chilli and vinegar recheado masala, then shallow fried until crisp.",
+    "origin": "A Goan beach-shack favourite; recheado masala is also used on prawns and other fish.",
+    "tip": "Coat in semolina and fry in a hot pan for a crisp crust.",
+    "allergens": [
+      "fish",
+      "gluten"
+    ],
+    "season": "Mackerel is a common local catch outside the monsoon ban.",
+    "sustainability": [
+      "Mackerel is a locally abundant fish when in season"
+    ],
+    "ingredients": [
+      {
+        "name": "Whole mackerel, cleaned and slit",
+        "qty": "4",
+        "group": "main"
+      },
+      {
+        "name": "Semolina (rava)",
+        "qty": "1/2 cup",
+        "group": "main"
+      },
+      {
+        "name": "Oil for shallow frying",
+        "qty": "4 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Dried Kashmiri red chillies",
+        "qty": "10",
+        "group": "masala"
+      },
+      {
+        "name": "Goan or malt vinegar",
+        "qty": "3 tbsp",
+        "group": "masala"
+      },
+      {
+        "name": "Garlic cloves",
+        "qty": "8",
+        "group": "masala"
+      },
+      {
+        "name": "Ginger",
+        "qty": "1 inch",
+        "group": "masala"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": "1 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Black peppercorns",
+        "qty": "6",
+        "group": "masala"
+      },
+      {
+        "name": "Cloves",
+        "qty": "3",
+        "group": "masala"
+      },
+      {
+        "name": "Turmeric powder",
+        "qty": "1/4 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Tamarind pulp",
+        "qty": "1 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Sugar",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Grind all the masala ingredients with vinegar into a thick paste.",
+      "Salt the fish and stuff the paste into the slits and rub on the outside.",
+      "Marinate for 30 minutes.",
+      "Coat lightly with semolina.",
+      "Shallow fry on medium heat for 4 to 5 minutes per side until crisp.",
+      "Serve with lime, onion rings and rice."
+    ]
+  },
+  {
+    "id": "bebinca",
+    "name": "Bebinca",
+    "local_name": "Bebinca",
+    "aliases": [
+      "bebinca",
+      "bibik",
+      "bebinka"
+    ],
+    "category": "dessert",
+    "diet": "eggetarian",
+    "spice": 1,
+    "protein": "low",
+    "description": "A layered Goan pudding of egg yolks, coconut milk and ghee, built one thin layer at a time.",
+    "origin": "The 'queen of Goan desserts', traditional at Christmas.",
+    "tip": "Cook each layer fully under the grill before adding the next; patience gives the stripes.",
+    "allergens": [
+      "egg",
+      "gluten",
+      "dairy"
+    ],
+    "season": "Year round; most traditional at Christmas.",
+    "sustainability": [
+      "Uses local coconut"
+    ],
+    "ingredients": [
+      {
+        "name": "Egg yolks",
+        "qty": "8",
+        "group": "main"
+      },
+      {
+        "name": "Thick coconut milk",
+        "qty": "2 cups",
+        "group": "main"
+      },
+      {
+        "name": "Sugar",
+        "qty": "1 cup",
+        "group": "main"
+      },
+      {
+        "name": "Refined flour (maida)",
+        "qty": "1 cup",
+        "group": "main"
+      },
+      {
+        "name": "Ghee",
+        "qty": "1/2 cup",
+        "group": "main"
+      },
+      {
+        "name": "Nutmeg powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Cardamom powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Whisk egg yolks, sugar, coconut milk, flour, nutmeg and cardamom into a smooth batter.",
+      "Heat a greased tin and pour a thin layer of batter.",
+      "Bake or grill until set and golden and brush with ghee.",
+      "Add the next layer and repeat until the batter is used.",
+      "Cool fully before turning out and slicing."
+    ]
+  },
+  {
+    "id": "patoleo",
+    "name": "Patoleo",
+    "local_name": "Patoleo",
+    "aliases": [
+      "patoleo",
+      "patolyo",
+      "patoleo steamed rice parcels"
+    ],
+    "category": "dessert",
+    "diet": "vegan",
+    "spice": 1,
+    "protein": "low",
+    "description": "Rice batter and coconut-jaggery filling steamed inside fragrant turmeric leaves.",
+    "origin": "Traditionally made during the Goan monsoon festival of Nagpanchami and Ganesh Chaturthi.",
+    "tip": "Use fresh turmeric leaves; they give the characteristic aroma.",
+    "allergens": [],
+    "season": "Turmeric leaves are most available during the monsoon.",
+    "sustainability": [
+      "Plant-based",
+      "Steamed in leaves, so no packaging",
+      "Uses seasonal leaves and local coconut"
+    ],
+    "ingredients": [
+      {
+        "name": "Turmeric leaves",
+        "qty": "8",
+        "group": "main"
+      },
+      {
+        "name": "Rice flour or soaked ground rice",
+        "qty": "1 cup",
+        "group": "main"
+      },
+      {
+        "name": "Grated coconut",
+        "qty": "1.5 cups",
+        "group": "main"
+      },
+      {
+        "name": "Jaggery",
+        "qty": "3/4 cup",
+        "group": "main"
+      },
+      {
+        "name": "Cardamom powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Salt",
+        "qty": "a pinch",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Cook coconut and jaggery gently until it becomes a moist filling and stir in cardamom.",
+      "Make a thin spreadable batter with rice flour, water and salt.",
+      "Spread a thin layer of batter on each turmeric leaf.",
+      "Add a spoonful of filling and fold the leaf over.",
+      "Steam for 15 to 20 minutes until the leaves are fragrant.",
+      "Serve warm."
+    ]
+  },
+  {
+    "id": "alsande-tonak",
+    "name": "Alsande Tonak",
+    "local_name": "Alsande Tonak",
+    "aliases": [
+      "alsande tonak",
+      "tonak",
+      "black eyed pea curry",
+      "alsande"
+    ],
+    "category": "main",
+    "diet": "vegan",
+    "spice": 3,
+    "protein": "high",
+    "description": "Black-eyed peas simmered in a spiced coconut gravy; hearty, plant-based and protein-rich.",
+    "origin": "A traditional Goan pulse curry, often served with pao.",
+    "tip": "Soak the peas overnight so they cook evenly.",
+    "allergens": [],
+    "season": "Year round.",
+    "sustainability": [
+      "Plant-based protein",
+      "Coconut is local"
+    ],
+    "ingredients": [
+      {
+        "name": "Black-eyed peas, soaked overnight",
+        "qty": "1 cup",
+        "group": "main"
+      },
+      {
+        "name": "Onion, chopped",
+        "qty": "1",
+        "group": "main"
+      },
+      {
+        "name": "Coconut oil",
+        "qty": "1 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Tamarind pulp",
+        "qty": "1 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Grated coconut",
+        "qty": "3/4 cup",
+        "group": "masala"
+      },
+      {
+        "name": "Dried red chillies",
+        "qty": "5",
+        "group": "masala"
+      },
+      {
+        "name": "Coriander seeds",
+        "qty": "1 tbsp",
+        "group": "masala"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Turmeric powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Garlic cloves",
+        "qty": "3",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Pressure cook or boil the soaked peas with salt until soft.",
+      "Grind coconut, chillies, coriander, cumin, turmeric and garlic into a paste.",
+      "Saute the onion in coconut oil until soft.",
+      "Add the paste, the peas and 1.5 cups of their cooking water.",
+      "Simmer for 10 minutes and finish with tamarind.",
+      "Serve with pao or rice."
+    ]
+  },
+  {
+    "id": "khatkhate",
+    "name": "Khatkhate",
+    "local_name": "Khatkhate",
+    "aliases": [
+      "khatkhate",
+      "kat kate",
+      "goan vegetable stew"
+    ],
+    "category": "main",
+    "diet": "vegan",
+    "spice": 2,
+    "protein": "medium",
+    "description": "A mild mixed-vegetable and pulse stew in a lightly spiced coconut base; a festive vegetarian staple.",
+    "origin": "Traditional in Goan Hindu homes, particularly on festive days, and a good example of Goan seasonal vegetable cooking.",
+    "tip": "Add vegetables in order of cooking time so nothing turns mushy.",
+    "allergens": [],
+    "season": "Uses whatever seasonal vegetables are available.",
+    "sustainability": [
+      "Plant-based",
+      "Uses seasonal local vegetables"
+    ],
+    "ingredients": [
+      {
+        "name": "Pumpkin, cubed",
+        "qty": "200 g",
+        "group": "main"
+      },
+      {
+        "name": "Sweet potato, cubed",
+        "qty": "1 medium",
+        "group": "main"
+      },
+      {
+        "name": "Raw banana, cubed",
+        "qty": "1",
+        "group": "main"
+      },
+      {
+        "name": "Drumstick pieces",
+        "qty": "2",
+        "group": "main"
+      },
+      {
+        "name": "Green peas",
+        "qty": "1/2 cup",
+        "group": "main"
+      },
+      {
+        "name": "Toor dal, cooked",
+        "qty": "1/4 cup",
+        "group": "main"
+      },
+      {
+        "name": "Coconut oil",
+        "qty": "1 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Grated coconut",
+        "qty": "3/4 cup",
+        "group": "masala"
+      },
+      {
+        "name": "Coriander seeds",
+        "qty": "1 tbsp",
+        "group": "masala"
+      },
+      {
+        "name": "Dried red chillies",
+        "qty": "3",
+        "group": "masala"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Turmeric powder",
+        "qty": "1/4 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Cinnamon",
+        "qty": "1/2 inch",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Grind coconut, coriander, chillies, cumin and cinnamon into a paste.",
+      "Boil the harder vegetables (drumstick, banana, sweet potato) with salt and turmeric.",
+      "Add pumpkin and peas and cook until tender.",
+      "Stir in the cooked dal and the coconut paste.",
+      "Simmer for 8 to 10 minutes, finish with coconut oil and serve."
+    ]
+  },
+  {
+    "id": "cabbage-foogath",
+    "name": "Cabbage Foogath",
+    "local_name": "Cabbage Foogath",
+    "aliases": [
+      "foogath",
+      "cabbage foogath",
+      "cabbage"
+    ],
+    "category": "side",
+    "diet": "vegan",
+    "spice": 2,
+    "protein": "low",
+    "description": "A quick, dry Goan vegetable stir fry with coconut and mustard seeds.",
+    "origin": "A common Goan side dish served with rice and curry.",
+    "tip": "Do not overcook; the cabbage should keep a slight bite.",
+    "allergens": [],
+    "season": "Cabbage is available in the cooler months.",
+    "sustainability": [
+      "Plant-based",
+      "Low-impact everyday side"
+    ],
+    "ingredients": [
+      {
+        "name": "Cabbage, finely shredded",
+        "qty": "400 g",
+        "group": "main"
+      },
+      {
+        "name": "Onion, chopped",
+        "qty": "1",
+        "group": "main"
+      },
+      {
+        "name": "Green chillies, slit",
+        "qty": "2",
+        "group": "main"
+      },
+      {
+        "name": "Grated coconut",
+        "qty": "1/2 cup",
+        "group": "main"
+      },
+      {
+        "name": "Coconut oil",
+        "qty": "1 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Mustard seeds",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Curry leaves",
+        "qty": "8",
+        "group": "masala"
+      },
+      {
+        "name": "Turmeric powder",
+        "qty": "1/4 tsp",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Heat coconut oil and pop the mustard seeds.",
+      "Add curry leaves, onion and green chillies and cook for 3 minutes.",
+      "Add cabbage, turmeric and salt.",
+      "Cover and cook on low heat for 8 minutes.",
+      "Stir in grated coconut, cook for 2 minutes and serve."
+    ]
+  },
+  {
+    "id": "sol-kadhi",
+    "name": "Sol Kadhi",
+    "local_name": "Sol Kadi",
+    "aliases": [
+      "sol kadhi",
+      "solkadhi",
+      "sol kadi",
+      "kokum drink"
+    ],
+    "category": "drink",
+    "diet": "vegan",
+    "spice": 1,
+    "protein": "low",
+    "description": "A cooling pink drink of coconut milk and kokum; a digestive served after spicy meals.",
+    "origin": "Coastal Konkan staple, served after seafood meals.",
+    "tip": "Serve chilled and do not boil after adding kokum.",
+    "allergens": [],
+    "season": "Kokum is harvested in summer and used dried through the year.",
+    "sustainability": [
+      "Plant-based",
+      "Kokum is a local Konkan fruit"
+    ],
+    "ingredients": [
+      {
+        "name": "Thick coconut milk",
+        "qty": "2 cups",
+        "group": "main"
+      },
+      {
+        "name": "Kokum petals",
+        "qty": "8",
+        "group": "main"
+      },
+      {
+        "name": "Warm water",
+        "qty": "1 cup",
+        "group": "main"
+      },
+      {
+        "name": "Garlic clove",
+        "qty": "1",
+        "group": "masala"
+      },
+      {
+        "name": "Green chilli",
+        "qty": "1",
+        "group": "masala"
+      },
+      {
+        "name": "Cumin powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": "1 tbsp",
+        "group": "masala"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Soak kokum in warm water for 20 minutes and squeeze to extract the colour.",
+      "Grind garlic and chilli with a little of the liquid.",
+      "Mix with coconut milk, cumin and salt.",
+      "Chill for 30 minutes.",
+      "Garnish with coriander and serve."
+    ]
+  },
+  {
+    "id": "mushroom-xacuti",
+    "name": "Mushroom Xacuti",
+    "local_name": "Mushroom Xacuti",
+    "aliases": [
+      "mushroom xacuti",
+      "veg xacuti",
+      "vegetable xacuti"
+    ],
+    "category": "main",
+    "diet": "vegan",
+    "spice": 4,
+    "protein": "medium",
+    "description": "The classic roasted coconut xacuti gravy, made with mushrooms for a plant-based version.",
+    "origin": "A vegetarian adaptation of the Goan xacuti.",
+    "tip": "Do not wash mushrooms; wipe them to avoid a watery gravy.",
+    "allergens": [],
+    "season": "Year round.",
+    "sustainability": [
+      "Plant-based",
+      "Low-impact protein"
+    ],
+    "ingredients": [
+      {
+        "name": "Button mushrooms, halved",
+        "qty": "400 g",
+        "group": "main"
+      },
+      {
+        "name": "Onions, sliced",
+        "qty": "2",
+        "group": "main"
+      },
+      {
+        "name": "Oil",
+        "qty": "2 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Tamarind pulp",
+        "qty": "1 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Grated coconut",
+        "qty": "1 cup",
+        "group": "masala"
+      },
+      {
+        "name": "Poppy seeds",
+        "qty": "1 tbsp",
+        "group": "masala"
+      },
+      {
+        "name": "Dried red chillies",
+        "qty": "8",
+        "group": "masala"
+      },
+      {
+        "name": "Coriander seeds",
+        "qty": "2 tbsp",
+        "group": "masala"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": "1 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Black peppercorns",
+        "qty": "10",
+        "group": "masala"
+      },
+      {
+        "name": "Cloves",
+        "qty": "4",
+        "group": "masala"
+      },
+      {
+        "name": "Cinnamon",
+        "qty": "1 inch",
+        "group": "masala"
+      },
+      {
+        "name": "Garlic cloves",
+        "qty": "6",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Dry roast coconut, poppy seeds and whole spices and grind with garlic and water.",
+      "Brown the onions in oil, then add the paste and cook for 10 minutes.",
+      "Add the mushrooms, salt and 1 cup water.",
+      "Simmer for 10 to 12 minutes.",
+      "Stir in tamarind and serve with pao."
+    ]
+  },
+  {
+    "id": "sannas",
+    "name": "Sannas",
+    "local_name": "Sanna",
+    "aliases": [
+      "sannas",
+      "sanna",
+      "goan idli",
+      "steamed rice cakes"
+    ],
+    "category": "breakfast",
+    "diet": "vegan",
+    "spice": 1,
+    "protein": "low",
+    "description": "Soft, slightly sweet steamed rice cakes made with coconut and fermented with toddy or yeast, eaten with curry.",
+    "origin": "The Goan answer to the idli, served at festive meals with sorpotel or chicken xacuti.",
+    "tip": "Let the batter ferment fully; the cakes should rise and look spongy.",
+    "allergens": [],
+    "season": "Year round.",
+    "sustainability": [
+      "Plant-based"
+    ],
+    "ingredients": [
+      {
+        "name": "Raw rice, soaked",
+        "qty": "2 cups",
+        "group": "main"
+      },
+      {
+        "name": "Grated coconut",
+        "qty": "1/2 cup",
+        "group": "main"
+      },
+      {
+        "name": "Cooked rice",
+        "qty": "1/4 cup",
+        "group": "main"
+      },
+      {
+        "name": "Sugar",
+        "qty": "2 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Toddy or instant yeast",
+        "qty": "3 tbsp or 1/2 tsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      }
+    ],
+    "steps": [
+      "Grind the rice, coconut and cooked rice into a smooth thick batter.",
+      "Add sugar, salt and toddy or yeast.",
+      "Cover and ferment for 6 to 8 hours until doubled.",
+      "Pour into greased moulds.",
+      "Steam for 12 to 15 minutes.",
+      "Serve warm with curry."
+    ]
+  },
+  {
+    "id": "ros-omelette",
+    "name": "Ros Omelette",
+    "local_name": "Ros Omelette",
+    "aliases": [
+      "ros omelette",
+      "ros omelet",
+      "omelette in gravy"
+    ],
+    "category": "breakfast",
+    "diet": "eggetarian",
+    "spice": 3,
+    "protein": "high",
+    "description": "A plain omelette served drowned in a spicy coconut-based gravy; a street-food breakfast favourite.",
+    "origin": "Popular in Goan cafes and market stalls and typically eaten with pao.",
+    "tip": "Keep the omelette soft so it soaks up the gravy.",
+    "allergens": [
+      "egg"
+    ],
+    "season": "Year round.",
+    "sustainability": [
+      "Simple low-waste breakfast"
+    ],
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "qty": "4",
+        "group": "main"
+      },
+      {
+        "name": "Onion, chopped",
+        "qty": "1",
+        "group": "main"
+      },
+      {
+        "name": "Tomato, chopped",
+        "qty": "1",
+        "group": "main"
+      },
+      {
+        "name": "Oil",
+        "qty": "2 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": "2 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Grated coconut",
+        "qty": "1/2 cup",
+        "group": "masala"
+      },
+      {
+        "name": "Dried red chillies",
+        "qty": "4",
+        "group": "masala"
+      },
+      {
+        "name": "Coriander seeds",
+        "qty": "1 tbsp",
+        "group": "masala"
+      },
+      {
+        "name": "Turmeric powder",
+        "qty": "1/4 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Garlic cloves",
+        "qty": "3",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Grind coconut, chillies, coriander seeds, turmeric and garlic into a paste.",
+      "Saute onion and tomato in oil, add the paste and 1 cup water for a thin gravy.",
+      "Simmer for 10 minutes.",
+      "Whisk eggs with onion, coriander and salt and make two soft omelettes.",
+      "Place omelettes in the hot gravy and serve with pao."
+    ]
+  },
+  {
+    "id": "neureos",
+    "name": "Neureos",
+    "local_name": "Neureos",
+    "aliases": [
+      "neureos",
+      "newri",
+      "karanji"
+    ],
+    "category": "dessert",
+    "diet": "vegetarian",
+    "spice": 1,
+    "protein": "low",
+    "description": "Crisp pastries stuffed with coconut, jaggery, nuts and cardamom; a Christmas sweet.",
+    "origin": "One of the traditional Goan Christmas kuswar (sweets).",
+    "tip": "Seal the edges well so the filling does not leak when frying.",
+    "allergens": [
+      "gluten",
+      "dairy",
+      "tree nuts"
+    ],
+    "season": "Most traditional at Christmas.",
+    "sustainability": [
+      "Local coconut and cashew"
+    ],
+    "ingredients": [
+      {
+        "name": "Refined flour (maida)",
+        "qty": "1.5 cups",
+        "group": "main"
+      },
+      {
+        "name": "Ghee",
+        "qty": "2 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Oil for frying",
+        "qty": "as needed",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "a pinch",
+        "group": "main"
+      },
+      {
+        "name": "Grated coconut",
+        "qty": "1 cup",
+        "group": "masala"
+      },
+      {
+        "name": "Jaggery",
+        "qty": "3/4 cup",
+        "group": "masala"
+      },
+      {
+        "name": "Cashew nuts, chopped",
+        "qty": "1/4 cup",
+        "group": "masala"
+      },
+      {
+        "name": "Raisins",
+        "qty": "2 tbsp",
+        "group": "masala"
+      },
+      {
+        "name": "Cardamom powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Rub ghee into flour with salt and knead a firm dough with water.",
+      "Cook coconut and jaggery until dry, then stir in cashews, raisins and cardamom.",
+      "Roll dough thinly, cut into circles and add filling.",
+      "Fold into half moons and seal the edges.",
+      "Deep fry until golden and drain."
+    ]
+  },
+  {
+    "id": "tendli-cashew",
+    "name": "Tendli Cashew Bhaji",
+    "local_name": "Tendli Cashew",
+    "aliases": [
+      "tendli cashew",
+      "tendli",
+      "tondli cashew",
+      "ivy gourd cashew"
+    ],
+    "category": "side",
+    "diet": "vegan",
+    "spice": 2,
+    "protein": "medium",
+    "description": "Ivy gourd stir fried with cashews and coconut.",
+    "origin": "A Goan vegetable dish that uses local cashews.",
+    "tip": "Slice tendli lengthwise so it cooks fast and absorbs flavour.",
+    "allergens": [
+      "tree nuts"
+    ],
+    "season": "Tendli is available most of the year.",
+    "sustainability": [
+      "Plant-based",
+      "Uses local cashew and coconut"
+    ],
+    "ingredients": [
+      {
+        "name": "Tendli (ivy gourd), sliced",
+        "qty": "300 g",
+        "group": "main"
+      },
+      {
+        "name": "Raw cashews, soaked",
+        "qty": "1/4 cup",
+        "group": "main"
+      },
+      {
+        "name": "Grated coconut",
+        "qty": "1/4 cup",
+        "group": "main"
+      },
+      {
+        "name": "Onion, chopped",
+        "qty": "1",
+        "group": "main"
+      },
+      {
+        "name": "Green chillies",
+        "qty": "2",
+        "group": "main"
+      },
+      {
+        "name": "Coconut oil",
+        "qty": "1 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Mustard seeds",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Curry leaves",
+        "qty": "8",
+        "group": "masala"
+      },
+      {
+        "name": "Turmeric powder",
+        "qty": "1/4 tsp",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Heat oil, pop mustard seeds and add curry leaves.",
+      "Add onion and chillies and cook until soft.",
+      "Add tendli, cashews, turmeric and salt.",
+      "Cover and cook on low heat for 10 minutes.",
+      "Stir in coconut and serve."
+    ]
+  },
+  {
+    "id": "prawn-caldin",
+    "name": "Prawn Caldin",
+    "local_name": "Caldin de Camarao",
+    "aliases": [
+      "caldin",
+      "prawn caldin",
+      "prawn curry",
+      "goan prawn curry",
+      "caldinho"
+    ],
+    "category": "main",
+    "diet": "pescatarian",
+    "spice": 2,
+    "protein": "high",
+    "description": "A mild, creamy yellow coconut curry; one of the gentlest Goan seafood dishes.",
+    "origin": "A Goan-Portuguese style mild curry; also made with fish or vegetables.",
+    "tip": "Do not boil hard after adding coconut milk.",
+    "allergens": [
+      "shellfish"
+    ],
+    "season": "Use fresh prawns.",
+    "sustainability": [
+      "Choose local, in-season prawns"
+    ],
+    "ingredients": [
+      {
+        "name": "Prawns, cleaned",
+        "qty": "500 g",
+        "group": "main"
+      },
+      {
+        "name": "Thick coconut milk",
+        "qty": "1 cup",
+        "group": "main"
+      },
+      {
+        "name": "Onion, chopped",
+        "qty": "1",
+        "group": "main"
+      },
+      {
+        "name": "Green chillies, slit",
+        "qty": "2",
+        "group": "main"
+      },
+      {
+        "name": "Coconut oil",
+        "qty": "1 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Tamarind pulp",
+        "qty": "1 tsp",
+        "group": "main"
+      },
+      {
+        "name": "Salt",
+        "qty": "to taste",
+        "group": "main"
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "qty": "1 tbsp",
+        "group": "masala"
+      },
+      {
+        "name": "Turmeric powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Cumin powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      },
+      {
+        "name": "Coriander powder",
+        "qty": "1 tsp",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Saute onion in coconut oil and add ginger-garlic paste.",
+      "Add turmeric, cumin, coriander and green chillies and cook for 2 minutes.",
+      "Add 1/2 cup water and the prawns and simmer for 4 minutes.",
+      "Pour in coconut milk and tamarind.",
+      "Warm gently for 3 minutes and serve with rice."
+    ]
+  },
+  {
+    "id": "dodol",
+    "name": "Dodol",
+    "local_name": "Dodol",
+    "aliases": [
+      "dodol",
+      "goan halwa"
+    ],
+    "category": "dessert",
+    "diet": "vegetarian",
+    "spice": 1,
+    "protein": "low",
+    "description": "A sticky, chewy sweet made of coconut milk, jaggery and rice flour with cashews.",
+    "origin": "A classic Goan sweet, often served at Christmas.",
+    "tip": "Stir constantly on low heat; it takes patience.",
+    "allergens": [
+      "tree nuts"
+    ],
+    "season": "Most traditional at Christmas.",
+    "sustainability": [
+      "Uses coconut, jaggery and cashew"
+    ],
+    "ingredients": [
+      {
+        "name": "Thick coconut milk",
+        "qty": "3 cups",
+        "group": "main"
+      },
+      {
+        "name": "Jaggery",
+        "qty": "1.5 cups",
+        "group": "main"
+      },
+      {
+        "name": "Rice flour",
+        "qty": "1 cup",
+        "group": "main"
+      },
+      {
+        "name": "Cashew nuts, chopped",
+        "qty": "1/4 cup",
+        "group": "main"
+      },
+      {
+        "name": "Ghee for greasing",
+        "qty": "1 tbsp",
+        "group": "main"
+      },
+      {
+        "name": "Cardamom powder",
+        "qty": "1/2 tsp",
+        "group": "masala"
+      }
+    ],
+    "steps": [
+      "Mix coconut milk, jaggery and rice flour and strain for a smooth mixture.",
+      "Cook on low heat, stirring constantly, until thick and glossy.",
+      "Add cashews and cardamom.",
+      "Pour into a greased tray and set.",
+      "Cool and cut into squares."
+    ]
+  }
+]

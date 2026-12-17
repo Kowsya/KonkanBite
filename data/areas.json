@@ -1,0 +1,268 @@
+[
+ {
+  "id": "panjim",
+  "name": "Panjim (Panaji)",
+  "region": "North Goa",
+  "lat": 15.4909,
+  "lng": 73.8278,
+  "highlights": [
+   "Fontainhas Latin Quarter heritage walk",
+   "Miramar and the Mandovi riverfront",
+   "Local bakeries and taverns in the old town"
+  ]
+ },
+ {
+  "id": "old-goa",
+  "name": "Old Goa",
+  "region": "North Goa",
+  "lat": 15.5009,
+  "lng": 73.9116,
+  "highlights": [
+   "Basilica of Bom Jesus and Se Cathedral (UNESCO World Heritage churches)",
+   "Quiet heritage lanes and old churches"
+  ]
+ },
+ {
+  "id": "mapusa",
+  "name": "Mapusa",
+  "region": "North Goa",
+  "lat": 15.5937,
+  "lng": 73.8135,
+  "highlights": [
+   "Mapusa market, traditionally busiest on Fridays (confirm on the day)",
+   "Local snacks and fresh produce"
+  ]
+ },
+ {
+  "id": "calangute",
+  "name": "Calangute",
+  "region": "North Goa",
+  "lat": 15.544,
+  "lng": 73.7553,
+  "highlights": [
+   "Calangute beach and sunset",
+   "Seafood shacks (many close or reduce hours in the monsoon)"
+  ]
+ },
+ {
+  "id": "candolim",
+  "name": "Candolim",
+  "region": "North Goa",
+  "lat": 15.5179,
+  "lng": 73.7629,
+  "highlights": [
+   "Fort Aguada views",
+   "Quieter beach and garden cafes"
+  ]
+ },
+ {
+  "id": "anjuna",
+  "name": "Anjuna",
+  "region": "North Goa",
+  "lat": 15.5736,
+  "lng": 73.7406,
+  "highlights": [
+   "Cliffside beach views",
+   "Cafes with plant-forward menus"
+  ]
+ },
+ {
+  "id": "ponda",
+  "name": "Ponda",
+  "region": "Central Goa",
+  "lat": 15.4033,
+  "lng": 74.0151,
+  "highlights": [
+   "Spice plantation visits (book ahead, season-dependent)",
+   "Temples and farm lunches"
+  ]
+ },
+ {
+  "id": "margao",
+  "name": "Margao (Madgaon)",
+  "region": "South Goa",
+  "lat": 15.273,
+  "lng": 73.9581,
+  "highlights": [
+   "Margao municipal market and local produce",
+   "Largo de Igreja heritage houses and sweets shops"
+  ]
+ },
+ {
+  "id": "colva",
+  "name": "Colva",
+  "region": "South Goa",
+  "lat": 15.279,
+  "lng": 73.922,
+  "highlights": [
+   "Colva beach sunset",
+   "Relaxed beach-side dining"
+  ]
+ },
+ {
+  "id": "palolem",
+  "name": "Palolem",
+  "region": "South Goa",
+  "lat": 15.0099,
+  "lng": 74.0232,
+  "highlights": [
+   "Palolem beach and quiet coves",
+   "Cabo de Rama fort day trip",
+   "Organic cafes and family kitchens"
+  ]
+ },
+ {
+  "id": "baga",
+  "name": "Baga",
+  "region": "North Goa",
+  "lat": 15.5553,
+  "lng": 73.7517,
+  "highlights": [
+   "Baga Beach",
+   "Tito's Lane nightlife strip"
+  ]
+ },
+ {
+  "id": "vagator",
+  "name": "Vagator",
+  "region": "North Goa",
+  "lat": 15.6006,
+  "lng": 73.744,
+  "highlights": [
+   "Chapora Fort",
+   "Vagator Beach"
+  ]
+ },
+ {
+  "id": "arambol",
+  "name": "Arambol",
+  "region": "North Goa",
+  "lat": 15.6867,
+  "lng": 73.7048,
+  "highlights": [
+   "Arambol Beach",
+   "Sweet Water Lake"
+  ]
+ },
+ {
+  "id": "morjim",
+  "name": "Morjim",
+  "region": "North Goa",
+  "lat": 15.631,
+  "lng": 73.735,
+  "highlights": [
+   "Morjim Beach",
+   "Chapora River"
+  ]
+ },
+ {
+  "id": "siolim",
+  "name": "Siolim",
+  "region": "North Goa",
+  "lat": 15.6196,
+  "lng": 73.7694,
+  "highlights": [
+   "Siolim village",
+   "Chapora River"
+  ]
+ },
+ {
+  "id": "assagao",
+  "name": "Assagao",
+  "region": "North Goa",
+  "lat": 15.5979,
+  "lng": 73.7861,
+  "highlights": [
+   "Assagao village lanes",
+   "Portuguese-era houses"
+  ]
+ },
+ {
+  "id": "porvorim",
+  "name": "Porvorim",
+  "region": "North Goa",
+  "lat": 15.526,
+  "lng": 73.819,
+  "highlights": [
+   "Reis Magos area",
+   "Close to Panjim"
+  ]
+ },
+ {
+  "id": "dona-paula",
+  "name": "Dona Paula",
+  "region": "North Goa",
+  "lat": 15.4528,
+  "lng": 73.801,
+  "highlights": [
+   "Dona Paula viewpoint",
+   "Where the Mandovi meets the sea"
+  ]
+ },
+ {
+  "id": "vasco",
+  "name": "Vasco da Gama",
+  "region": "South Goa",
+  "lat": 15.3982,
+  "lng": 73.8113,
+  "highlights": [
+   "Vasco town",
+   "Close to Dabolim airport"
+  ]
+ },
+ {
+  "id": "majorda",
+  "name": "Majorda",
+  "region": "South Goa",
+  "lat": 15.307,
+  "lng": 73.91,
+  "highlights": [
+   "Majorda Beach",
+   "Village churches"
+  ]
+ },
+ {
+  "id": "betalbatim",
+  "name": "Betalbatim",
+  "region": "South Goa",
+  "lat": 15.297,
+  "lng": 73.906,
+  "highlights": [
+   "Betalbatim Beach",
+   "Quiet coastline"
+  ]
+ },
+ {
+  "id": "benaulim",
+  "name": "Benaulim",
+  "region": "South Goa",
+  "lat": 15.257,
+  "lng": 73.926,
+  "highlights": [
+   "Benaulim Beach",
+   "Village life and paddy fields"
+  ]
+ },
+ {
+  "id": "cavelossim",
+  "name": "Cavelossim",
+  "region": "South Goa",
+  "lat": 15.17,
+  "lng": 73.942,
+  "highlights": [
+   "Cavelossim Beach",
+   "Sal River"
+  ]
+ },
+ {
+  "id": "agonda",
+  "name": "Agonda",
+  "region": "South Goa",
+  "lat": 15.045,
+  "lng": 73.988,
+  "highlights": [
+   "Agonda Beach",
+   "Quiet south coast"
+  ]
+ }
+]

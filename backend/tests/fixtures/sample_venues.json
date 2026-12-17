@@ -1,0 +1,1586 @@
+[
+ {
+  "id": "panjim-bakehouse",
+  "name": "Test Fontainhas Bakehouse",
+    "area": "panjim",
+  "type": "bakery",
+  "cuisines": [
+   "Goan",
+   "Bakery"
+  ],
+  "meals": [
+   "breakfast",
+   "snack"
+  ],
+  "open": "07:30",
+  "close": "19:30",
+  "closed_days": [],
+  "capacity": 16,
+  "price_range": [
+   40,
+   180
+  ],
+  "menu": [
+   {
+    "name": "Poi bread with butter",
+    "price": 60,
+    "diet": "vegetarian",
+    "spice": 1,
+    "allergens": [
+     "gluten",
+     "dairy"
+    ],
+    "ingredients": [
+     "wheat flour",
+     "butter",
+     "yeast"
+    ],
+    "protein": "low",
+    "category": "breakfast",
+    "meals": [
+     "breakfast",
+     "snack"
+    ]
+   },
+   {
+    "dish_id": "sannas",
+    "price": 90
+   },
+   {
+    "dish_id": "patoleo",
+    "price": 110
+   },
+   {
+    "dish_id": "neureos",
+    "price": 120
+   },
+   {
+    "dish_id": "bebinca",
+    "price": 140
+   },
+   {
+    "name": "Masala chai",
+    "price": 40,
+    "diet": "vegetarian",
+    "spice": 1,
+    "allergens": [
+     "dairy"
+    ],
+    "ingredients": [
+     "tea",
+     "milk",
+     "spices"
+    ],
+    "protein": "low",
+    "category": "drink",
+    "meals": [
+     "breakfast",
+     "snack"
+    ]
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_business",
+    "evidence": "Family run bakery (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "waste",
+    "evidence": "Unsold bread donated daily (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A neighbourhood bakery serving fresh poi and Goan sweets."
+ },
+ {
+  "id": "panjim-tavern",
+  "name": "Test Riverside Goan Tavern",
+    "area": "panjim",
+  "type": "tavern",
+  "cuisines": [
+   "Goan"
+  ],
+  "meals": [
+   "lunch",
+   "dinner"
+  ],
+  "open": "12:00",
+  "close": "22:30",
+  "closed_days": [],
+  "capacity": 30,
+  "price_range": [
+   150,
+   420
+  ],
+  "menu": [
+   {
+    "dish_id": "xit-kodi",
+    "price": 280
+   },
+   {
+    "dish_id": "chicken-cafreal",
+    "price": 340
+   },
+   {
+    "dish_id": "prawn-caldin",
+    "price": 360
+   },
+   {
+    "dish_id": "recheado-mackerel",
+    "price": 300
+   },
+   {
+    "dish_id": "alsande-tonak",
+    "price": 220
+   },
+   {
+    "dish_id": "cabbage-foogath",
+    "price": 150
+   },
+   {
+    "dish_id": "sol-kadhi",
+    "price": 80
+   },
+   {
+    "dish_id": "bebinca",
+    "price": 150
+   },
+   {
+    "dish_id": "pork-vindaloo",
+    "price": 380
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_sourcing",
+    "evidence": "Fish bought from local landing centres (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "seafood",
+    "evidence": "Seasonal fish menu that pauses in the monsoon ban (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "local_business",
+    "evidence": "Locally owned (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A family tavern serving classic Goan home cooking."
+ },
+ {
+  "id": "panjim-greenthali",
+  "name": "Test Green Thali House",
+    "area": "panjim",
+  "type": "thali",
+  "cuisines": [
+   "Goan",
+   "Vegetarian"
+  ],
+  "meals": [
+   "lunch",
+   "dinner"
+  ],
+  "open": "11:30",
+  "close": "21:30",
+  "closed_days": [],
+  "capacity": 28,
+  "price_range": [
+   160,
+   320
+  ],
+  "menu": [
+   {
+    "dish_id": "khatkhate",
+    "price": 240
+   },
+   {
+    "dish_id": "alsande-tonak",
+    "price": 200
+   },
+   {
+    "dish_id": "cabbage-foogath",
+    "price": 140
+   },
+   {
+    "dish_id": "tendli-cashew",
+    "price": 180
+   },
+   {
+    "dish_id": "sol-kadhi",
+    "price": 70
+   },
+   {
+    "dish_id": "patoleo",
+    "price": 100
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "plant_forward",
+    "evidence": "Fully vegetarian menu (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "seasonal",
+    "evidence": "Vegetables chosen by season (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "local_sourcing",
+    "evidence": "Vegetables from nearby farms (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A vegetarian Goan thali kitchen using seasonal vegetables."
+ },
+ {
+  "id": "panjim-chaicafe",
+  "name": "Test Konkan Chai Cafe",
+    "area": "panjim",
+  "type": "cafe",
+  "cuisines": [
+   "Goan",
+   "Cafe"
+  ],
+  "meals": [
+   "breakfast",
+   "snack"
+  ],
+  "open": "08:00",
+  "close": "21:00",
+  "closed_days": [],
+  "capacity": 20,
+  "price_range": [
+   60,
+   220
+  ],
+  "menu": [
+   {
+    "dish_id": "ros-omelette",
+    "price": 180
+   },
+   {
+    "dish_id": "sannas",
+    "price": 90
+   },
+   {
+    "name": "Poi bread with butter",
+    "price": 60,
+    "diet": "vegetarian",
+    "spice": 1,
+    "allergens": [
+     "gluten",
+     "dairy"
+    ],
+    "ingredients": [
+     "wheat flour",
+     "butter",
+     "yeast"
+    ],
+    "protein": "low",
+    "category": "breakfast",
+    "meals": [
+     "breakfast",
+     "snack"
+    ]
+   },
+   {
+    "dish_id": "neureos",
+    "price": 120
+   },
+   {
+    "dish_id": "sol-kadhi",
+    "price": 80
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_business",
+    "evidence": "Locally owned cafe (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "waste",
+    "evidence": "Portion size options and coffee-ground composting (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A relaxed cafe for Goan breakfast and tea."
+ },
+ {
+  "id": "oldgoa-kitchen",
+  "name": "Test Old Goa Heritage Kitchen",
+    "area": "old-goa",
+  "type": "restaurant",
+  "cuisines": [
+   "Goan"
+  ],
+  "meals": [
+   "lunch",
+   "snack"
+  ],
+  "open": "11:00",
+  "close": "18:00",
+  "closed_days": [
+   "Monday"
+  ],
+  "capacity": 24,
+  "price_range": [
+   150,
+   360
+  ],
+  "menu": [
+   {
+    "dish_id": "xit-kodi",
+    "price": 260
+   },
+   {
+    "dish_id": "mushroom-xacuti",
+    "price": 260
+   },
+   {
+    "dish_id": "alsande-tonak",
+    "price": 210
+   },
+   {
+    "dish_id": "patoleo",
+    "price": 110
+   },
+   {
+    "dish_id": "dodol",
+    "price": 90
+   },
+   {
+    "dish_id": "sol-kadhi",
+    "price": 70
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_sourcing",
+    "evidence": "Ingredients sourced from nearby villages (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "local_business",
+    "evidence": "Run by a local family (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A heritage-house kitchen near the churches of Old Goa."
+ },
+ {
+  "id": "mapusa-stall",
+  "name": "Test Mapusa Market Snack Stall",
+    "area": "mapusa",
+  "type": "market stall",
+  "cuisines": [
+   "Goan",
+   "Street food"
+  ],
+  "meals": [
+   "breakfast",
+   "lunch"
+  ],
+  "open": "07:00",
+  "close": "14:00",
+  "closed_days": [],
+  "capacity": 12,
+  "price_range": [
+   60,
+   180
+  ],
+  "menu": [
+   {
+    "dish_id": "ros-omelette",
+    "price": 120
+   },
+   {
+    "dish_id": "sannas",
+    "price": 70
+   },
+   {
+    "dish_id": "alsande-tonak",
+    "price": 160
+   },
+   {
+    "name": "Poi bread with butter",
+    "price": 50,
+    "diet": "vegetarian",
+    "spice": 1,
+    "allergens": [
+     "gluten",
+     "dairy"
+    ],
+    "ingredients": [
+     "wheat flour",
+     "butter",
+     "yeast"
+    ],
+    "protein": "low",
+    "category": "breakfast",
+    "meals": [
+     "breakfast",
+     "snack"
+    ]
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_sourcing",
+    "evidence": "Produce bought from market growers (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "local_business",
+    "evidence": "Market vendor (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A market-side stall for breakfast and quick Goan lunch."
+ },
+ {
+  "id": "mapusa-homekitchen",
+  "name": "Test Mapusa Home Kitchen",
+    "area": "mapusa",
+  "type": "cloud kitchen",
+  "cuisines": [
+   "Goan",
+   "Vegan"
+  ],
+  "meals": [
+   "lunch",
+   "dinner"
+  ],
+  "open": "11:00",
+  "close": "21:00",
+  "closed_days": [],
+  "capacity": 20,
+  "price_range": [
+   180,
+   380
+  ],
+  "menu": [
+   {
+    "dish_id": "khatkhate",
+    "price": 230
+   },
+   {
+    "dish_id": "mushroom-xacuti",
+    "price": 260
+   },
+   {
+    "dish_id": "tendli-cashew",
+    "price": 180
+   },
+   {
+    "dish_id": "cabbage-foogath",
+    "price": 140
+   },
+   {
+    "dish_id": "alsande-tonak",
+    "price": 190
+   },
+   {
+    "dish_id": "sol-kadhi",
+    "price": 70
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "plant_forward",
+    "evidence": "Plant-based menu (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "seasonal",
+    "evidence": "Weekly seasonal vegetable menu (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "waste",
+    "evidence": "Reusable containers and surplus donation (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A plant-forward home kitchen delivering and hosting small groups."
+ },
+ {
+  "id": "calangute-shack",
+  "name": "Test Calangute Seafood Shack",
+    "area": "calangute",
+  "type": "shack",
+  "cuisines": [
+   "Goan",
+   "Seafood"
+  ],
+  "meals": [
+   "lunch",
+   "dinner",
+   "snack"
+  ],
+  "open": "10:00",
+  "close": "22:30",
+  "closed_days": [],
+  "capacity": 36,
+  "price_range": [
+   200,
+   520
+  ],
+  "menu": [
+   {
+    "dish_id": "recheado-mackerel",
+    "price": 320
+   },
+   {
+    "dish_id": "prawn-balchao",
+    "price": 380
+   },
+   {
+    "dish_id": "xit-kodi",
+    "price": 300
+   },
+   {
+    "dish_id": "prawn-caldin",
+    "price": 380
+   },
+   {
+    "dish_id": "sol-kadhi",
+    "price": 90
+   },
+   {
+    "dish_id": "cabbage-foogath",
+    "price": 160
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "seafood",
+    "evidence": "Menu changes with the daily catch (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "local_business",
+    "evidence": "Locally owned shack (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A beach shack focused on local seafood. Seasonal operation (test fixture)."
+ },
+ {
+  "id": "candolim-garden",
+  "name": "Test Candolim Garden Cafe",
+    "area": "candolim",
+  "type": "cafe",
+  "cuisines": [
+   "Goan",
+   "International"
+  ],
+  "meals": [
+   "breakfast",
+   "lunch",
+   "dinner"
+  ],
+  "open": "08:00",
+  "close": "22:00",
+  "closed_days": [],
+  "capacity": 26,
+  "price_range": [
+   180,
+   480
+  ],
+  "menu": [
+   {
+    "dish_id": "khatkhate",
+    "price": 260
+   },
+   {
+    "dish_id": "ros-omelette",
+    "price": 190
+   },
+   {
+    "dish_id": "chicken-xacuti",
+    "price": 380
+   },
+   {
+    "dish_id": "prawn-caldin",
+    "price": 390
+   },
+   {
+    "name": "Mild vegetable pasta",
+    "price": 320,
+    "diet": "vegetarian",
+    "spice": 1,
+    "allergens": [
+     "gluten",
+     "dairy"
+    ],
+    "ingredients": [
+     "pasta",
+     "vegetables",
+     "cream"
+    ],
+    "protein": "medium",
+    "category": "main",
+    "meals": [
+     "lunch",
+     "dinner"
+    ]
+   },
+   {
+    "name": "Shakshuka (mild)",
+    "price": 300,
+    "diet": "eggetarian",
+    "spice": 2,
+    "allergens": [
+     "egg"
+    ],
+    "ingredients": [
+     "eggs",
+     "tomato",
+     "onion",
+     "bell pepper"
+    ],
+    "protein": "high",
+    "category": "breakfast",
+    "meals": [
+     "breakfast",
+     "lunch"
+    ]
+   },
+   {
+    "name": "Lentil soup with bread",
+    "price": 240,
+    "diet": "vegan",
+    "spice": 1,
+    "allergens": [
+     "gluten"
+    ],
+    "ingredients": [
+     "lentils",
+     "vegetables",
+     "bread"
+    ],
+    "protein": "high",
+    "category": "main",
+    "meals": [
+     "lunch",
+     "dinner"
+    ]
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_business",
+    "evidence": "Locally owned (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "waste",
+    "evidence": "Composts kitchen scraps (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A garden cafe with Goan and international options for mixed groups."
+ },
+ {
+  "id": "anjuna-plant",
+  "name": "Test Anjuna Plant Kitchen",
+    "area": "anjuna",
+  "type": "restaurant",
+  "cuisines": [
+   "Vegan",
+   "Goan",
+   "International"
+  ],
+  "meals": [
+   "breakfast",
+   "lunch",
+   "dinner"
+  ],
+  "open": "09:00",
+  "close": "22:00",
+  "closed_days": [],
+  "capacity": 24,
+  "price_range": [
+   200,
+   450
+  ],
+  "menu": [
+   {
+    "dish_id": "mushroom-xacuti",
+    "price": 280
+   },
+   {
+    "dish_id": "khatkhate",
+    "price": 250
+   },
+   {
+    "dish_id": "tendli-cashew",
+    "price": 190
+   },
+   {
+    "dish_id": "sol-kadhi",
+    "price": 90
+   },
+   {
+    "name": "Tofu and vegetable stir fry (mild)",
+    "price": 330,
+    "diet": "vegan",
+    "spice": 1,
+    "allergens": [
+     "soy"
+    ],
+    "ingredients": [
+     "tofu",
+     "vegetables",
+     "soy sauce"
+    ],
+    "protein": "high",
+    "category": "main",
+    "meals": [
+     "lunch",
+     "dinner"
+    ]
+   },
+   {
+    "name": "Chickpea and coconut bowl",
+    "price": 290,
+    "diet": "vegan",
+    "spice": 2,
+    "allergens": [],
+    "ingredients": [
+     "chickpeas",
+     "coconut",
+     "rice",
+     "vegetables"
+    ],
+    "protein": "high",
+    "category": "main",
+    "meals": [
+     "lunch",
+     "dinner"
+    ]
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "plant_forward",
+    "evidence": "Fully plant-based menu (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "local_sourcing",
+    "evidence": "Vegetables from regional growers (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "waste",
+    "evidence": "Surplus food donation (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A plant-based kitchen with Goan twists."
+ },
+ {
+  "id": "ponda-farmlunch",
+  "name": "Test Ponda Spice Farm Lunch",
+    "area": "ponda",
+  "type": "farm lunch",
+  "cuisines": [
+   "Goan",
+   "Vegetarian"
+  ],
+  "meals": [
+   "lunch"
+  ],
+  "open": "11:30",
+  "close": "16:00",
+  "closed_days": [],
+  "capacity": 30,
+  "price_range": [
+   250,
+   450
+  ],
+  "menu": [
+   {
+    "dish_id": "khatkhate",
+    "price": 320
+   },
+   {
+    "dish_id": "alsande-tonak",
+    "price": 260
+   },
+   {
+    "dish_id": "cabbage-foogath",
+    "price": 180
+   },
+   {
+    "dish_id": "tendli-cashew",
+    "price": 230
+   },
+   {
+    "dish_id": "sol-kadhi",
+    "price": 90
+   },
+   {
+    "dish_id": "patoleo",
+    "price": 120
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_sourcing",
+    "evidence": "Ingredients grown on the farm (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "seasonal",
+    "evidence": "Menu follows the harvest (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "plant_forward",
+    "evidence": "Vegetarian lunch (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A farm lunch of seasonal vegetarian Goan dishes."
+ },
+ {
+  "id": "margao-fishthali",
+  "name": "Test Margao Fish Thali Place",
+    "area": "margao",
+  "type": "thali",
+  "cuisines": [
+   "Goan",
+   "Seafood"
+  ],
+  "meals": [
+   "lunch"
+  ],
+  "open": "11:30",
+  "close": "15:30",
+  "closed_days": [
+   "Sunday"
+  ],
+  "capacity": 34,
+  "price_range": [
+   180,
+   400
+  ],
+  "menu": [
+   {
+    "dish_id": "xit-kodi",
+    "price": 220
+   },
+   {
+    "dish_id": "ambot-tik",
+    "price": 280
+   },
+   {
+    "dish_id": "recheado-mackerel",
+    "price": 260
+   },
+   {
+    "dish_id": "sol-kadhi",
+    "price": 60
+   },
+   {
+    "dish_id": "cabbage-foogath",
+    "price": 110
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_sourcing",
+    "evidence": "Fish from nearby landing sites (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "seafood",
+    "evidence": "Seasonal catch only (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "local_business",
+    "evidence": "Family business (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A local lunch thali place popular with residents."
+ },
+ {
+  "id": "margao-sweets",
+  "name": "Test Margao Sweet and Snack House",
+    "area": "margao",
+  "type": "bakery",
+  "cuisines": [
+   "Goan",
+   "Sweets"
+  ],
+  "meals": [
+   "breakfast",
+   "snack"
+  ],
+  "open": "08:30",
+  "close": "20:00",
+  "closed_days": [],
+  "capacity": 16,
+  "price_range": [
+   50,
+   180
+  ],
+  "menu": [
+   {
+    "dish_id": "bebinca",
+    "price": 130
+   },
+   {
+    "dish_id": "dodol",
+    "price": 90
+   },
+   {
+    "dish_id": "neureos",
+    "price": 110
+   },
+   {
+    "dish_id": "patoleo",
+    "price": 100
+   },
+   {
+    "dish_id": "sannas",
+    "price": 80
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_business",
+    "evidence": "Third-generation sweet shop (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "local_sourcing",
+    "evidence": "Coconut and jaggery sourced regionally (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A traditional Goan sweet shop."
+ },
+ {
+  "id": "colva-shack",
+  "name": "Test Colva Sunset Shack",
+    "area": "colva",
+  "type": "shack",
+  "cuisines": [
+   "Goan",
+   "Seafood"
+  ],
+  "meals": [
+   "lunch",
+   "dinner",
+   "snack"
+  ],
+  "open": "11:00",
+  "close": "22:00",
+  "closed_days": [],
+  "capacity": 32,
+  "price_range": [
+   200,
+   520
+  ],
+  "menu": [
+   {
+    "dish_id": "xit-kodi",
+    "price": 290
+   },
+   {
+    "dish_id": "prawn-caldin",
+    "price": 370
+   },
+   {
+    "dish_id": "recheado-mackerel",
+    "price": 310
+   },
+   {
+    "dish_id": "prawn-balchao",
+    "price": 370
+   },
+   {
+    "dish_id": "cabbage-foogath",
+    "price": 150
+   },
+   {
+    "dish_id": "sol-kadhi",
+    "price": 80
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "seafood",
+    "evidence": "Catch-of-the-day menu (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "local_business",
+    "evidence": "Locally owned shack (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A relaxed beachside shack for sunset dinners."
+ },
+ {
+  "id": "palolem-organic",
+  "name": "Test Palolem Organic Cafe",
+    "area": "palolem",
+  "type": "cafe",
+  "cuisines": [
+   "Goan",
+   "Vegan",
+   "International"
+  ],
+  "meals": [
+   "breakfast",
+   "lunch",
+   "dinner"
+  ],
+  "open": "08:00",
+  "close": "21:30",
+  "closed_days": [],
+  "capacity": 24,
+  "price_range": [
+   180,
+   420
+  ],
+  "menu": [
+   {
+    "dish_id": "khatkhate",
+    "price": 240
+   },
+   {
+    "dish_id": "sannas",
+    "price": 90
+   },
+   {
+    "dish_id": "alsande-tonak",
+    "price": 200
+   },
+   {
+    "dish_id": "tendli-cashew",
+    "price": 180
+   },
+   {
+    "name": "Chickpea and coconut bowl",
+    "price": 280,
+    "diet": "vegan",
+    "spice": 2,
+    "allergens": [],
+    "ingredients": [
+     "chickpeas",
+     "coconut",
+     "rice",
+     "vegetables"
+    ],
+    "protein": "high",
+    "category": "main",
+    "meals": [
+     "lunch",
+     "dinner"
+    ]
+   },
+   {
+    "name": "Fruit and coconut breakfast bowl",
+    "price": 200,
+    "diet": "vegan",
+    "spice": 1,
+    "allergens": [
+     "tree nuts"
+    ],
+    "ingredients": [
+     "seasonal fruit",
+     "coconut",
+     "nuts"
+    ],
+    "protein": "low",
+    "category": "breakfast",
+    "meals": [
+     "breakfast",
+     "snack"
+    ]
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_sourcing",
+    "evidence": "Produce from nearby organic growers (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "seasonal",
+    "evidence": "Daily menu follows the harvest (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "plant_forward",
+    "evidence": "Plant-forward menu (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A plant-forward cafe near Palolem beach."
+ },
+ {
+  "id": "palolem-family",
+  "name": "Test Palolem Family Kitchen",
+    "area": "palolem",
+  "type": "restaurant",
+  "cuisines": [
+   "Goan"
+  ],
+  "meals": [
+   "lunch",
+   "dinner"
+  ],
+  "open": "12:00",
+  "close": "22:00",
+  "closed_days": [],
+  "capacity": 26,
+  "price_range": [
+   200,
+   480
+  ],
+  "menu": [
+   {
+    "dish_id": "xit-kodi",
+    "price": 280
+   },
+   {
+    "dish_id": "ambot-tik",
+    "price": 320
+   },
+   {
+    "dish_id": "pork-vindaloo",
+    "price": 380
+   },
+   {
+    "dish_id": "sorpotel",
+    "price": 360
+   },
+   {
+    "dish_id": "prawn-caldin",
+    "price": 380
+   },
+   {
+    "dish_id": "cabbage-foogath",
+    "price": 150
+   },
+   {
+    "dish_id": "sol-kadhi",
+    "price": 80
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_sourcing",
+    "evidence": "Fish from local fishers (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "local_business",
+    "evidence": "Family kitchen (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A family-run kitchen serving traditional Goan dishes."
+ },
+ {
+  "id": "colva-cafe",
+  "name": "Test Colva Morning Cafe",
+    "area": "colva",
+  "type": "cafe",
+  "cuisines": [
+   "Goan",
+   "Cafe"
+  ],
+  "meals": [
+   "breakfast",
+   "snack",
+   "lunch"
+  ],
+  "open": "07:30",
+  "close": "18:00",
+  "closed_days": [],
+  "capacity": 18,
+  "price_range": [
+   60,
+   300
+  ],
+  "menu": [
+   {
+    "dish_id": "ros-omelette",
+    "price": 160
+   },
+   {
+    "dish_id": "sannas",
+    "price": 80
+   },
+   {
+    "name": "Poi bread with butter",
+    "price": 55,
+    "diet": "vegetarian",
+    "spice": 1,
+    "allergens": [
+     "gluten",
+     "dairy"
+    ],
+    "ingredients": [
+     "wheat flour",
+     "butter",
+     "yeast"
+    ],
+    "protein": "low",
+    "category": "breakfast",
+    "meals": [
+     "breakfast",
+     "snack"
+    ]
+   },
+   {
+    "dish_id": "alsande-tonak",
+    "price": 190
+   },
+   {
+    "dish_id": "sol-kadhi",
+    "price": 70
+   },
+   {
+    "dish_id": "neureos",
+    "price": 110
+   },
+   {
+    "name": "Masala chai",
+    "price": 35,
+    "diet": "vegetarian",
+    "spice": 1,
+    "allergens": [
+     "dairy"
+    ],
+    "ingredients": [
+     "tea",
+     "milk",
+     "spices"
+    ],
+    "protein": "low",
+    "category": "drink",
+    "meals": [
+     "breakfast",
+     "snack"
+    ]
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_business",
+    "evidence": "Locally owned cafe (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "waste",
+    "evidence": "Offers half portions to reduce waste (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A bright cafe for a Goan breakfast near Colva beach."
+ },
+ {
+  "id": "calangute-cafe",
+  "name": "Test Calangute Sunrise Cafe",
+    "area": "calangute",
+  "type": "cafe",
+  "cuisines": [
+   "Goan",
+   "International"
+  ],
+  "meals": [
+   "breakfast",
+   "snack",
+   "lunch"
+  ],
+  "open": "07:30",
+  "close": "17:30",
+  "closed_days": [],
+  "capacity": 20,
+  "price_range": [
+   60,
+   320
+  ],
+  "menu": [
+   {
+    "dish_id": "ros-omelette",
+    "price": 170
+   },
+   {
+    "dish_id": "sannas",
+    "price": 85
+   },
+   {
+    "dish_id": "khatkhate",
+    "price": 230
+   },
+   {
+    "dish_id": "neureos",
+    "price": 115
+   },
+   {
+    "name": "Fruit and coconut breakfast bowl",
+    "price": 190,
+    "diet": "vegan",
+    "spice": 1,
+    "allergens": [
+     "tree nuts"
+    ],
+    "ingredients": [
+     "seasonal fruit",
+     "coconut",
+     "nuts"
+    ],
+    "protein": "low",
+    "category": "breakfast",
+    "meals": [
+     "breakfast",
+     "snack"
+    ]
+   },
+   {
+    "name": "Masala chai",
+    "price": 35,
+    "diet": "vegetarian",
+    "spice": 1,
+    "allergens": [
+     "dairy"
+    ],
+    "ingredients": [
+     "tea",
+     "milk",
+     "spices"
+    ],
+    "protein": "low",
+    "category": "drink",
+    "meals": [
+     "breakfast",
+     "snack"
+    ]
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_sourcing",
+    "evidence": "Seasonal fruit from nearby growers (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "local_business",
+    "evidence": "Locally owned (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A casual breakfast and light-lunch cafe."
+ },
+ {
+  "id": "margao-dinnerhouse",
+  "name": "Test Margao Goan Dinner House",
+    "area": "margao",
+  "type": "restaurant",
+  "cuisines": [
+   "Goan"
+  ],
+  "meals": [
+   "dinner",
+   "lunch"
+  ],
+  "open": "12:00",
+  "close": "22:30",
+  "closed_days": [],
+  "capacity": 30,
+  "price_range": [
+   170,
+   420
+  ],
+  "menu": [
+   {
+    "dish_id": "xit-kodi",
+    "price": 250
+   },
+   {
+    "dish_id": "chicken-xacuti",
+    "price": 330
+   },
+   {
+    "dish_id": "alsande-tonak",
+    "price": 200
+   },
+   {
+    "dish_id": "khatkhate",
+    "price": 220
+   },
+   {
+    "dish_id": "cabbage-foogath",
+    "price": 130
+   },
+   {
+    "dish_id": "bebinca",
+    "price": 140
+   },
+   {
+    "dish_id": "sol-kadhi",
+    "price": 70
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_business",
+    "evidence": "Family restaurant (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   },
+   {
+    "criterion": "local_sourcing",
+    "evidence": "Vegetables from Margao market (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A family dinner house for classic Goan meals in Margao."
+ },
+ {
+  "id": "ponda-teastall",
+  "name": "Test Ponda Village Tea Stall",
+    "area": "ponda",
+  "type": "tea stall",
+  "cuisines": [
+   "Goan",
+   "Street food"
+  ],
+  "meals": [
+   "breakfast",
+   "snack"
+  ],
+  "open": "07:00",
+  "close": "18:00",
+  "closed_days": [],
+  "capacity": 10,
+  "price_range": [
+   30,
+   150
+  ],
+  "menu": [
+   {
+    "dish_id": "sannas",
+    "price": 60
+   },
+   {
+    "dish_id": "ros-omelette",
+    "price": 110
+   },
+   {
+    "name": "Poi bread with butter",
+    "price": 40,
+    "diet": "vegetarian",
+    "spice": 1,
+    "allergens": [
+     "gluten",
+     "dairy"
+    ],
+    "ingredients": [
+     "wheat flour",
+     "butter",
+     "yeast"
+    ],
+    "protein": "low",
+    "category": "breakfast",
+    "meals": [
+     "breakfast",
+     "snack"
+    ]
+   },
+   {
+    "name": "Masala chai",
+    "price": 25,
+    "diet": "vegetarian",
+    "spice": 1,
+    "allergens": [
+     "dairy"
+    ],
+    "ingredients": [
+     "tea",
+     "milk",
+     "spices"
+    ],
+    "protein": "low",
+    "category": "drink",
+    "meals": [
+     "breakfast",
+     "snack"
+    ]
+   },
+   {
+    "dish_id": "neureos",
+    "price": 90
+   }
+  ],
+  "sustainability": [
+   {
+    "criterion": "local_business",
+    "evidence": "Village vendor (test fixture)",
+    "source": "Test fixture",
+    "verified": false
+   }
+  ],
+  "description": "A simple village stall for breakfast and tea."
+ }
+]
