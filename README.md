@@ -201,7 +201,6 @@ The prototype does not claim production-grade load/security certification, a com
 **Programme:** MSc Artificial Intelligence  
 **Report date:** October 2026
 
-This is a collaborative academic project. Please refer to the project report and repository history for the implementation details. Individual contributions should be described accurately by each contributor.
 
 ## Security and data note
 
